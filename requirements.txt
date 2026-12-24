@@ -16,3 +16,8 @@ matplotlib
 pandas 
 scikit-learn
 
+
+pytesseract
+pillow
+transformers
+
